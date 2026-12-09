@@ -1,15 +1,127 @@
 {
   "$schema": "../schema/videos.schema.json",
-  "generated_at": "2026-11-24T03:40:33Z",
-  "last_synced_at": "2026-11-23T11:00:02Z",
+  "generated_at": "2026-12-09T03:18:02Z",
+  "last_synced_at": "2026-12-08T12:32:08Z",
   "source_query": "from:ofc_shokuzai has:videos -is:retweet",
   "videos": [
+    {
+      "id": "2130279258199347291",
+      "url": "https://x.com/ofc_shokuzai/status/2130279258199347291",
+      "posted_at": "2026-12-08T12:32:08Z",
+      "duration_sec": 174,
+      "text": "【🎥ライブ映像公開】\n\n2026.12.08 (TUE) BLAZE GOTANDA\n贖罪なワンマン2 -新約と洗礼、祝祭の黙示録-より\n本日初披露の「PINQ」「蕚」の映像を公開！\n\n#美味しい贖罪 https://t.co/Iv54JFrxh8",
+      "tags": []
+    },
+    {
+      "id": "2129531306056777846",
+      "url": "https://x.com/ofc_shokuzai/status/2129531306056777846",
+      "posted_at": "2026-12-06T11:00:02Z",
+      "duration_sec": 50,
+      "text": "༺†━━━━━━━━━━†༻\n\n            𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n         𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n            贖罪なワンマン2\n   -新約と洗礼、祝祭の黙示録-\n              🕯あと2日🕯\n\n༺†━━━━━━━━━━†༻\n\n𝐓𝐈𝐂𝐊𝐄𝐓\nhttps://t.co/drAiRCk9Ym\n\n#美味しい贖罪 https://t.co/zpcCmYhaVu",
+      "tags": []
+    },
+    {
+      "id": "2129168912080339211",
+      "url": "https://x.com/ofc_shokuzai/status/2129168912080339211",
+      "posted_at": "2026-12-05T11:00:01Z",
+      "duration_sec": 172,
+      "text": "༺†━━━━━━━━━━†༻\n\n            𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n         𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n            贖罪なワンマン2\n   -新約と洗礼、祝祭の黙示録-\n              🕯あと3日🕯\n\n༺†━━━━━━━━━━†༻\n\n𝐓𝐈𝐂𝐊𝐄𝐓\nhttps://t.co/drAiRCkHNU\n\n#美味しい贖罪 https://t.co/mKJ8duY2rr",
+      "tags": []
+    },
+    {
+      "id": "2128806537804316877",
+      "url": "https://x.com/ofc_shokuzai/status/2128806537804316877",
+      "posted_at": "2026-12-04T11:00:04Z",
+      "duration_sec": 87,
+      "text": "༺†━━━━━━━━━━†༻\n\n            𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n         𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n            贖罪なワンマン2\n   -新約と洗礼、祝祭の黙示録-\n              🕯あと4日🕯\n\n༺†━━━━━━━━━━†༻\n\n𝐓𝐈𝐂𝐊𝐄𝐓\nhttps://t.co/drAiRCkHNU\n\n#美味しい贖罪 https://t.co/A9UR7r3duu",
+      "tags": []
+    },
+    {
+      "id": "2128444153964925340",
+      "url": "https://x.com/ofc_shokuzai/status/2128444153964925340",
+      "posted_at": "2026-12-03T11:00:05Z",
+      "duration_sec": 61,
+      "text": "༺†━━━━━━━━━━†༻\n\n            𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n         𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n            贖罪なワンマン2\n   -新約と洗礼、祝祭の黙示録-\n              🕯あと5日🕯\n\n༺†━━━━━━━━━━†༻\n\n𝐓𝐈𝐂𝐊𝐄𝐓\nhttps://t.co/drAiRCk9Ym\n\n#美味しい贖罪 https://t.co/u2crRcWDSS",
+      "tags": []
+    },
+    {
+      "id": "2128111943680397726",
+      "url": "https://x.com/ofc_shokuzai/status/2128111943680397726",
+      "posted_at": "2026-12-02T13:00:00Z",
+      "duration_sec": 111,
+      "text": "༺†━━━━━━━━━━†༻\n\n            𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n         𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n            贖罪なワンマン2\n   -新約と洗礼、祝祭の黙示録-\n              🕯あと6日🕯\n\n༺†━━━━━━━━━━†༻\n\n𝐓𝐈𝐂𝐊𝐄𝐓\nhttps://t.co/drAiRCk9Ym\n\n#美味しい贖罪 https://t.co/vPVVproDfD",
+      "tags": []
+    },
+    {
+      "id": "2127764659608461526",
+      "url": "https://x.com/ofc_shokuzai/status/2127764659608461526",
+      "posted_at": "2026-12-01T14:00:01Z",
+      "duration_sec": 87,
+      "text": "༺†━━━━━━━━━━†༻\n\n            𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n         𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n            贖罪なワンマン2\n  -新約と洗礼、祝祭の黙示録-\n              🕯あと7日🕯\n\n༺†━━━━━━━━━━†༻\n\n𝐓𝐈𝐂𝐊𝐄𝐓\nhttps://t.co/drAiRCk9Ym\n\n#美味しい贖罪 https://t.co/VM8STpKVrm",
+      "tags": []
+    },
+    {
+      "id": "2127386124855529801",
+      "url": "https://x.com/ofc_shokuzai/status/2127386124855529801",
+      "posted_at": "2026-11-30T12:55:51Z",
+      "duration_sec": 409,
+      "text": "【🎥ライブ映像公開】\n\n2026.11.30 (MON) 新宿MARZ\n現体制ラスト -贖罪なミニワンマン-の様子を全曲ダイジェストで公開！\n\n#美味しい贖罪 https://t.co/y1OjQjI3Xh",
+      "tags": []
+    },
+    {
+      "id": "2126632203044127061",
+      "url": "https://x.com/ofc_shokuzai/status/2126632203044127061",
+      "posted_at": "2026-11-28T11:00:02Z",
+      "duration_sec": 180,
+      "text": "༺†━━━━━━━━━†༻\n「ジーザスコード †贖いのすゝめ†」\n༺†━━━━━━━━━†༻\n\n🕯1周年ワンマンまであと10日🕯\n\n𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n𝐚𝐭 𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n贖罪なワンマン2 -新約と洗礼、祝祭の黙示録-\nhttps://t.co/drAiRCkHNU\n\n#美味しい贖罪\n#美味しい贖罪のすすめ https://t.co/rnju1fOZVZ",
+      "tags": []
+    },
+    {
+      "id": "2126269805686894963",
+      "url": "https://x.com/ofc_shokuzai/status/2126269805686894963",
+      "posted_at": "2026-11-27T11:00:00Z",
+      "duration_sec": 57,
+      "text": "༺†━━━━━━━━━†༻\n   「終末、美味しいものを」\n༺†━━━━━━━━━†༻\n\n🕯1周年ワンマンまであと11日🕯\n\n𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n𝐚𝐭 𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n贖罪なワンマン2 -新約と洗礼、祝祭の黙示録-\nhttps://t.co/drAiRCkHNU\n\n#美味しい贖罪\n#美味しい贖罪のすすめ https://t.co/Jc61WQezBe",
+      "tags": []
+    },
+    {
+      "id": "2125907436431139238",
+      "url": "https://x.com/ofc_shokuzai/status/2125907436431139238",
+      "posted_at": "2026-11-26T11:00:04Z",
+      "duration_sec": 138,
+      "text": "༺†━━━━━━━━━†༻\n       「シュガークロイツ」\n༺†━━━━━━━━━†༻\n\n🕯1周年ワンマンまであと12日🕯\n\n𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n𝐚𝐭 𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n贖罪なワンマン2 -新約と洗礼、祝祭の黙示録-\nhttps://t.co/drAiRCk9Ym\n\n#美味しい贖罪\n#美味しい贖罪のすすめ https://t.co/mmO0SkQGah",
+      "tags": []
+    },
+    {
+      "id": "2125545035987055023",
+      "url": "https://x.com/ofc_shokuzai/status/2125545035987055023",
+      "posted_at": "2026-11-25T11:00:01Z",
+      "duration_sec": 94,
+      "text": "༺†━━━━━━━━━†༻\n                  「53」\n༺†━━━━━━━━━†༻\n\n🕯1周年ワンマンまであと13日🕯\n\n𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n𝐚𝐭 𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n贖罪なワンマン2 -新約と洗礼、祝祭の黙示録-\nhttps://t.co/drAiRCkHNU\n\n#美味しい贖罪\n#美味しい贖罪のすすめ https://t.co/vrGrPIEFQk",
+      "tags": []
+    },
+    {
+      "id": "2125259757766463670",
+      "url": "https://x.com/ofc_shokuzai/status/2125259757766463670",
+      "posted_at": "2026-11-24T16:06:26Z",
+      "duration_sec": 174,
+      "text": "†━ ♱♰⋆♱⋆♰♱ ━†\n\n       「罰罰」\n\n†━ ♱♰⋆♱⋆♰♱ ━†\n\n2026.11.26(TUE)\nhttps://t.co/MnducqdMA7 Presents\n「美味しいイベント」 -Family restaurant-にて\n絽彩あゆサプライズ出演の映像を公開！\n\n𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n𝐚𝐭 𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n贖罪なワンマン2 -新約と洗礼、祝祭の黙示録-\nhttps://t.co/nU7engEP5J\n\n#美味しい贖罪\n#美味しい贖罪のすすめ",
+      "tags": []
+    },
+    {
+      "id": "2125238260209533028",
+      "url": "https://x.com/ofc_shokuzai/status/2125238260209533028",
+      "posted_at": "2026-11-24T14:41:00Z",
+      "duration_sec": 106,
+      "text": "༺†━━━━━━━━━†༻\n         「マギ・アポルカ」\n༺†━━━━━━━━━†༻\n\n🕯1周年ワンマンまであと14日🕯\n\n𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n𝐚𝐭 𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n贖罪なワンマン2 -新約と洗礼、祝祭の黙示録-\nhttps://t.co/drAiRCkHNU\n\n#美味しい贖罪\n#美味しい贖罪のすすめ https://t.co/7WG3qrTHO3",
+      "tags": []
+    },
     {
       "id": "2124820262403367092",
       "url": "https://x.com/ofc_shokuzai/status/2124820262403367092",
       "posted_at": "2026-11-23T11:00:02Z",
       "duration_sec": 92,
-      "text": "༺†━━━━━━━━━†༻\n              「L'Oeil」\n༺†━━━━━━━━━†༻\n\n🕯1周年ワンマンまであと15日🕯\n\n𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n𝐚𝐭 𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n贖罪なワンマン2 -新約と洗礼、祝祭の黙示録-\nhttps://l-tike.com/artist/000000001036930/\n\n#美味しい贖罪\n#美味しい贖罪のすすめ https://t.co/P24waO2P2X",
+      "text": "༺†━━━━━━━━━†༻\n              「L'Oeil」\n༺†━━━━━━━━━†༻\n\n🕯1周年ワンマンまであと15日🕯\n\n𝟐𝟎𝟐𝟔.𝟏𝟐.𝟎𝟖 𝐓𝐔𝐄\n𝐚𝐭 𝐁𝐋𝐀𝐙𝐄 𝐆𝐎𝐓𝐀𝐍𝐃𝐀\n贖罪なワンマン2 -新約と洗礼、祝祭の黙示録-\nhttps://t.co/drAiRCkHNU\n\n#美味しい贖罪\n#美味しい贖罪のすすめ https://t.co/P24waO2P2X",
       "tags": []
     },
     {

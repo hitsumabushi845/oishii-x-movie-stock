@@ -1,9 +1,17 @@
 {
   "$schema": "../schema/videos.schema.json",
-  "generated_at": "2026-11-24T03:41:08Z",
-  "last_synced_at": "2026-10-21T13:29:58Z",
+  "generated_at": "2026-12-09T03:18:34Z",
+  "last_synced_at": "2026-11-24T15:33:14Z",
   "source_query": "from:oishii_inc has:videos -is:retweet",
   "videos": [
+    {
+      "id": "2125251402742243561",
+      "url": "https://x.com/oishii_inc/status/2125251402742243561",
+      "posted_at": "2026-11-24T15:33:14Z",
+      "duration_sec": 270,
+      "text": "【🎥ライブ映像公開】 2026.11.24 (TUE) Spotify O-Crest\nhttps://t.co/jlGY80u5XV Presents\n「美味しいイベント」 -Family restaurant- https://t.co/PDmKrCLzdS",
+      "tags": []
+    },
     {
       "id": "2112899195690696943",
       "url": "https://x.com/oishii_inc/status/2112899195690696943",
