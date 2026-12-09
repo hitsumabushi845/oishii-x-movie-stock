@@ -1,9 +1,25 @@
 {
   "$schema": "../schema/videos.schema.json",
-  "generated_at": "2026-11-24T03:40:22Z",
-  "last_synced_at": "2026-11-23T14:48:03Z",
+  "generated_at": "2026-12-09T03:17:28Z",
+  "last_synced_at": "2026-12-05T13:34:52Z",
   "source_query": "from:official_aimai has:videos -is:retweet",
   "videos": [
+    {
+      "id": "2129207882587746721",
+      "url": "https://x.com/official_aimai/status/2129207882587746721",
+      "posted_at": "2026-12-05T13:34:52Z",
+      "duration_sec": 172,
+      "text": "「Qton」\n#美味しい曖昧ってなぁに https://t.co/yDdPE2phMS",
+      "tags": []
+    },
+    {
+      "id": "2128806533576221102",
+      "url": "https://x.com/official_aimai/status/2128806533576221102",
+      "posted_at": "2026-12-04T11:00:03Z",
+      "duration_sec": 70,
+      "text": "【🎥ミニオフショット公開】\n\nIDOL BATTLE ALIVE 2026に向けて\n自分たちで準備を進めていた様子を少しだけ公開！\n\n#美味しい曖昧 https://t.co/xmOshuSVub",
+      "tags": []
+    },
     {
       "id": "2124877643841704114",
       "url": "https://x.com/official_aimai/status/2124877643841704114",
