@@ -1,9 +1,25 @@
 {
   "$schema": "../schema/videos.schema.json",
-  "generated_at": "2026-12-09T03:17:28Z",
-  "last_synced_at": "2026-12-05T13:34:52Z",
+  "generated_at": "2026-12-22T10:02:25Z",
+  "last_synced_at": "2026-12-12T15:14:45Z",
   "source_query": "from:official_aimai has:videos -is:retweet",
   "videos": [
+    {
+      "id": "2131769733880131687",
+      "url": "https://x.com/official_aimai/status/2131769733880131687",
+      "posted_at": "2026-12-12T15:14:45Z",
+      "duration_sec": 289,
+      "text": "【🎥ライブ映像公開】\n2026.12.10(THU) Spotify O-Crest\nhttps://t.co/TTNd0Z6BPU Presents\n「美味しいイベント」 -Family restaurant-より\n\n「sugar beat」\n\n#美味しい曖昧 #オイシイファミレス https://t.co/UYn7sQvuHF",
+      "tags": []
+    },
+    {
+      "id": "2131760007381491831",
+      "url": "https://x.com/official_aimai/status/2131760007381491831",
+      "posted_at": "2026-12-12T14:36:06Z",
+      "duration_sec": 146,
+      "text": "「圧倒」\n#美味しい曖昧ってなぁに https://t.co/BIgvp7yx2n",
+      "tags": []
+    },
     {
       "id": "2129207882587746721",
       "url": "https://x.com/official_aimai/status/2129207882587746721",
